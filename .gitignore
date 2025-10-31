@@ -1,0 +1,77 @@
+# Compiled executables
+*.exe
+*.dll
+*.so
+*.dylib
+
+# Delphi compiled units
+*.dcu
+*.dcpil
+*.dcp
+*.dcuil
+
+# Backup files
+*.~*
+*.bak
+*.gdipackage
+
+# IDE files
+*.dsk
+*.dof
+*.cfg
+*.ddp
+*.local
+*.identcache
+*.otares
+*.stat
+
+# Project files
+*.dproj.local
+*.dproj.*.local
+*.buildmode
+
+# Debug files
+*.tvsconfig
+*.dbk
+*.rsm
+*.rsmil
+
+# Deployment files
+*.deployproj
+*.deploypsi
+
+# Package files
+*.bpl
+*.bpi
+
+# Temporary files
+__history/
+__recovery/
+*.tmp
+
+# Binary files
+*.res
+*.rs?  # Resource files
+
+# IDE directories
+Win32/
+Win64/
+OSX32/
+iOSDevice/
+Android/
+lib/
+libs/
+
+# RAD Studio directories
+/Debug/
+/Release/
+/Backup/
+/History/
+
+# Third party
+/packages/
+/components/
+
+# Environment specific
+*.env
+*.env.local
